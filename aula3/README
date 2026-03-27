@@ -1,0 +1,18 @@
+Estrutura basica html
+
+Criar a estrutura básica de um site
+Usar tags semânticas
+Trabalhar com listas
+Criar links (inclusive localização/mapa)
+
+
+<!DOCTYPE html> → tipo do documento
+<html> → raiz do site
+<head> → configurações
+<body> → conteúdo visível
+
+<header> → topo
+<nav> → menu
+<main> → conteúdo principal
+<section> → blocos
+<footer> → rodapé
